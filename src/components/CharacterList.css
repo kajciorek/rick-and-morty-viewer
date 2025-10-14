@@ -1,0 +1,54 @@
+.character-list-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(39, 43, 51);
+    min-height: calc(100vh - 80px);
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+@media (min-width: 769px) {
+    .character-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.pagination-area {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.load-more-button {
+    background-color: rgb(32, 35, 41);
+    color: rgb(245, 245, 245);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 700;
+}
+
+.load-more-button:hover {
+    background-color: rgb(60, 62, 68);
+    color: rgb(255, 152, 0);
+}
+
+.loading-message,
+.error-message,
+.no-more-data {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 1rem;
+}
+
+.error-message {
+    color: rgb(214, 61, 46);
+}
